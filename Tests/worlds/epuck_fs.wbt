@@ -1,0 +1,55 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puckGroundSensors.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation 0.20602471686186521 0.8766695977779865 -0.43474617005072247 0.7723921558150127
+  position -2.0497157315945267 0.6137686621761586 1.4508204613299294
+  follow "e-puck"
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  rotation 0 0 1 -1.5707953071795862
+  floorSize 1.2 1.8
+  floorTileSize 1.2 1.8
+  floorAppearance PBRAppearance {
+    baseColorMap ImageTexture {
+      url [
+        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/worlds/textures/oval_line.png"
+      ]
+    }
+    roughness 1
+    metalness 0
+  }
+}
+DEF E_PUCK E-puck {
+  hidden position_0_0 423.545124886679
+  hidden position_0_1 423.8208316899298
+  hidden linearVelocity_0 0.06660881611263651 -0.08641997586383805 -4.076943889610156e-05
+  hidden angularVelocity_0 0.4518214473510951 0.351162631386181 -0.005672535971938791
+  hidden rotation_1 0 -1 0 3.7114760015328896
+  hidden linearVelocity_1 0.06826418168436263 -0.08869356995563417 6.891760613507722e-05
+  hidden angularVelocity_1 4.434533379288635 3.413641181944733 -0.012093250115394406
+  hidden rotation_2 0 -1 0 3.435769198282105
+  hidden linearVelocity_2 0.06840729530042589 -0.08858436027393382 4.9788810371342857e-05
+  hidden angularVelocity_2 4.429452491039039 3.420211221859124 -0.008272548130677494
+  translation 0.7012340703047292 0.2771733060006077 -6.604342549412952e-05
+  rotation -0.008817056511177654 -0.01729762928509877 -0.9998115080031806 0.9127463064023742
+  controller "marche_pas_zbi"
+  window "botstudio"
+  camera_width 40
+  camera_height 1
+  groundSensorsSlot [
+    E-puckGroundSensors {
+    }
+  ]
+}
